@@ -1,4 +1,4 @@
-# OKLCH Color Module Documentation
+# OKLCH
 
 ## Overview
 
@@ -242,5 +242,6 @@ The OKLCH color space is based on the Oklab color space, which was designed to b
 - Improved chroma uniformity  
 - More predictable lightness behavior
 - Superior color difference metrics
+
 
 This makes OKLCH ideal for applications requiring high-quality color interpolation, such as UI gradients, data visualization, and artistic color manipulation.
